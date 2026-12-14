@@ -1,0 +1,17 @@
+GRPO group 1/16  exact-match reward 0.500  updates 2
+GRPO group 2/16  exact-match reward 0.500  updates 4
+GRPO group 3/16  exact-match reward 0.667  updates 6
+GRPO group 4/16  exact-match reward 0.333  updates 8
+GRPO group 5/16  exact-match reward 0.000  updates 8
+GRPO group 6/16  exact-match reward 0.000  updates 8
+GRPO group 7/16  exact-match reward 0.833  updates 10
+GRPO group 8/16  exact-match reward 0.000  updates 10
+GRPO group 9/16  exact-match reward 0.833  updates 12
+GRPO group 10/16  exact-match reward 0.167  updates 14
+GRPO group 11/16  exact-match reward 0.000  updates 14
+GRPO group 12/16  exact-match reward 0.000  updates 14
+GRPO group 13/16  exact-match reward 0.167  updates 16
+GRPO group 14/16  exact-match reward 0.000  updates 16
+GRPO group 15/16  exact-match reward 0.500  updates 18
+GRPO group 16/16  exact-match reward 0.833  updates 20
+Peak MLX memory: 3.009 GB

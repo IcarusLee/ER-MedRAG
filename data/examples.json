@@ -1,0 +1,21 @@
+[
+  {
+    "id": "medqa",
+    "dataset": "MedQA",
+    "label": "非典型苯丙酮尿症",
+    "text": "A routine newborn screening test for phenylketonuria in a male neonate shows a serum phenylalanine concentration of 44 mg/dL (N < 20). He is started on a special diet and the hyperphenylalaninemia resolves. At a routine well-child examination 4 months later, the physician notices that he has persistent head lag. On examination, he has blue eyes, pale skin, blonde hair, and generalized hypotonia. His serum prolactin level is markedly elevated. Supplementation of which of the following substances is most likely to prevent further complications of this patient's condition?\nA. Tyrosine\nB. Pyridoxine\nC. Thiamine\nD. Tetrahydrobiopterin"
+  },
+  {
+    "id": "medmcqa",
+    "dataset": "MedMCQA",
+    "label": "肝素拮抗剂",
+    "text": "The antidote for heparin is:\nA. Penicillinase\nB. Protamine sulphate\nC. Pryosulphate\nD. Potassium sulphate",
+    "triplet_limit": 5
+  },
+  {
+    "id": "pubmedqa",
+    "dataset": "PubMedQA",
+    "label": "舌下静脉曲张与高血压",
+    "text": "Is there a connection between sublingual varices and hypertension?"
+  }
+]

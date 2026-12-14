@@ -1,0 +1,5 @@
+[project]
+name = "er-medrag-course"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["mlx-lm[train]==0.31.3"]

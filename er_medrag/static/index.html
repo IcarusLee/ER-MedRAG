@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ER-MedRAG · 医学证据问答</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="workspace">
+    <header class="masthead">
+      <span class="wordmark">ER-MedRAG</span>
+      <a href="https://doi.org/10.1007/s44443-026-00825-0" target="_blank" rel="noopener noreferrer">查看论文 ↗</a>
+    </header>
+
+    <section class="query">
+      <h1>医学证据问答</h1>
+      <form id="query-form">
+        <label for="question">英文题目</label>
+        <textarea id="question" rows="6" required maxlength="2500" spellcheck="false"
+          placeholder="粘贴英文问题。选择题每个选项另起一行，判断题可只输入题干。"></textarea>
+        <div class="query-actions">
+          <div id="examples" class="examples" aria-label="演示题"></div>
+          <button type="submit" id="submit" class="primary">检索并作答 <span aria-hidden="true">↗</span></button>
+        </div>
+        <p id="query-error" class="error" role="alert" hidden></p>
+      </form>
+    </section>
+
+    <div class="results">
+      <section class="panel evidence" aria-labelledby="evidence-title">
+        <header class="panel-header">
+          <h2 id="evidence-title">证据三元组</h2>
+          <span id="evidence-count" class="count" hidden></span>
+        </header>
+        <p id="evidence-status" class="status" role="status">提交题目后查看抽取结果。</p>
+        <div id="triplets"></div>
+        <details id="passage-list" hidden>
+          <summary>查看召回的原文片段</summary>
+          <div id="passages"></div>
+        </details>
+      </section>
+
+      <section class="panel conclusion" aria-labelledby="conclusion-title">
+        <header class="panel-header"><h2 id="conclusion-title">最终答案</h2></header>
+        <p id="answer-status" class="status" role="status">本地模型根据题目和三元组作答。</p>
+        <div id="answer-body" hidden>
+          <p id="answer-letter" class="answer-letter" hidden></p>
+          <p id="answer-text" class="answer-text"></p>
+          <p id="answer-model" class="model"></p>
+        </div>
+        <button id="retry" type="button" class="secondary" hidden>重试生成</button>
+      </section>
+    </div>
+
+    <footer>NLP 课程演示 · 数据集题目与文献证据</footer>
+  </main>
+</body>
+</html>
