@@ -12,9 +12,5 @@ artifacts/respondent_sft/
 backups/
 /ER-MedRAG.pdf
 /RAG/
-/data/MedQA-USMLE/
-/data/MedMCQA/dev.json
-/data/MedMCQA/test.json
-/data/PubMedQA/
 *.pem
 *.key
